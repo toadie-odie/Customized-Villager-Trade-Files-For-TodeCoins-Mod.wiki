@@ -2,7 +2,9 @@
 
 The Custom Villager Trades Mod allows you to customize villager trades with JSON files. These files are my personal customizations using that mod for my mods.
 
-Specifically, these files are for customizing the villager trades for the TodeCoins mod I've made.
+Specifically, these files are for customizing the villager trades for the TodeCoins mod I've made. You can find them in this folder of the repository:
+
+* https://github.com/toadie-odie/Customized-Villager-Trade-Files-For-TodeCoins-Mod/tree/main/CustomVillagerTradesMod
 
 In order to use these files with my TodeCoins mod, you will need to download the Custom Villager Trades Mod from here:
 
